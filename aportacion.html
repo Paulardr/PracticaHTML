@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aportacion</title>
+</head>
+<body>
+    <header>
+        <img src="img/logo_peluche.png" alt="logo_peluche" width="150" height="150">
+        <h1>¡Forma parte del Mundo de Peluches!</h1>
+        <p>Selecciona tu aportación, elige tu recompensa y ayúdanos a hacer realidad nuestra colección de peluches</p>
+        <nav>
+            <ul>
+                <li><a href="#datos_personales">Datos personales</a></li>
+                <li><a href="#recompensa">Aportación y recompensa</a></li>
+                <li><a href="#envio">Dirección de envío</a></li>
+                <li><a href="#pago">Método de pago</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Formulario de aportación</h2>
+            <form action="confirmacion.html" method="get">
+                <fieldset id="datos_personales">
+                    <legend>Datos personales</legend>
+                    <div>
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" maxlength="50" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="apellidos">Apellidos</label>
+                        <input type="text" id="apellidos" name="apellidos" maxlength="100" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono"
+                        pattern="[0-9]{9}" maxlength="9" required>
+                    </div>
+                </fieldset>
+
+                <fieldset id="recompensa">
+                    <legend>Aportación y recompensa</legend>
+                    <label for="seleccion_recompensa">Selecciona la cantidad que deseas aportar</label>
+                    <select id="seleccion_recompensa" name="recompensa" required>
+                        <option value="" selected disabled>Selecciona una recompensa</option>
+                        <option value="5">5 €: Pack de pegatinas</option>
+                        <option value="15">15 €: Llavero de un personaje</option>
+                        <option value="25">25 €: Un peluche pequeño a elegir</option>
+                        <option value="45">45 €: Dos peluches pequeños a elegir</option>
+                        <option value="100">100 €: Un peluche grande y un llavero</option>
+                        <option value="200">200 €: Colección completa y peluche exclusivo</option>
+                    </select>
+                </fieldset>
+
+                <fieldset id="envio">
+                    <legend>Datos de envío</legend>
+                    <div>
+                        <label for="direccion">Dirección</label>
+                        <input type="text" id="direccion" name="direccion" maxlength="150" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="numero">Número</label>
+                        <input type="text" id="numero" name="numero" maxlength="10" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="piso">Piso</label>
+                        <input type="text" id="piso" name="piso" maxlength="10">
+                    </div>
+                    <br>
+                    <div>
+                        <label for="puerta">Puerta</label>
+                        <input type="text" id="puerta" name="puerta" maxlength="10">
+                    </div>
+                    <br>
+                    <div>
+                        <label for="codigo_postal">Código postal</label>
+                        <input type="text" id="codigo_postal" name="codigo_postal"
+                            pattern="[0-9]{5}" maxlength="5" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="localidad">Localidad</label>
+                        <input type="text" id="localidad" name="localidad" maxlength="100" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="provincia">Provincia</label>
+                        <input type="text" id="provincia" name="provincia" maxlength="50" required>
+                    </div>
+                </fieldset>
+                
+                <fieldset id="pago">
+                    <legend>Método de pago y confirmación</legend>
+                    <input type="radio" id="tb" name="metodoDePago" value="tarjeta_bancaria" required>
+                    <label for="tb">Tarjeta bancaria</label>
+                    <input type="radio" id="p" name="metodoDePago" value="paypal" required>
+                    <label for="p">PayPal</label>
+                    <input type="radio" id="b" name="metodoDePago" value="bizum" required>
+                    <label for="b">Bizum</label>
+                    <br>
+                    <input type="checkbox" id="condiciones" name="condiciones" required>
+                    <label for="condiciones">Acepto las condiciones</label>
+                    <br>
+                    <input type="checkbox" id="novedades" name="novedades">
+                    <label for="novedades">Quiero recibir novedades del proyecto</label>
+                </fieldset>
+
+                <div>
+                    <button type="submit">Aportar</button>
+                    <button type="reset">Limpiar formulario</button>
+                </div>
+            </form>
+        </section>
+
+        <div>
+            <a href="proyecto.html">Volver al proyecto</a>
+            <a href="login.html">Cerrar sesión</a>
+        </div>
+
+    </main>
+    <footer>&copy; 2026 Paula Rey</footer>
+</body>
+</html>
